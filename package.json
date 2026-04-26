@@ -1,0 +1,9 @@
+{
+  "name": "@gutu-plugin/connections-core",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./framework/builtin-plugins/connections-core/src/host-plugin/index.ts"
+  }
+}

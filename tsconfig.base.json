@@ -1,0 +1,636 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "verbatimModuleSyntax": true,
+    "skipLibCheck": true,
+    "types": [
+      "bun-types",
+      "react",
+      "react-dom"
+    ],
+    "baseUrl": ".",
+    "paths": {
+      "@gutu/cli": [
+        "../../gutu-core/framework/core/cli/src/index.ts"
+      ],
+      "@platform/commands": [
+        "../../gutu-core/framework/core/commands/src/index.ts"
+      ],
+      "@platform/db-drizzle": [
+        "../../gutu-core/framework/core/db-drizzle/src/index.ts"
+      ],
+      "@gutu/ecosystem": [
+        "../../gutu-core/framework/core/ecosystem/src/index.ts"
+      ],
+      "@platform/events": [
+        "../../gutu-core/framework/core/events/src/index.ts"
+      ],
+      "@platform/jobs": [
+        "../../gutu-core/framework/core/jobs/src/index.ts"
+      ],
+      "@gutu/kernel": [
+        "../../gutu-core/framework/core/kernel/src/index.ts"
+      ],
+      "@platform/permissions": [
+        "../../gutu-core/framework/core/permissions/src/index.ts"
+      ],
+      "@platform/kernel": [
+        "../../gutu-core/framework/core/platform-kernel/src/index.ts"
+      ],
+      "@platform/plugin-solver": [
+        "../../gutu-core/framework/core/plugin-solver/src/index.ts"
+      ],
+      "@gutu/release": [
+        "../../gutu-core/framework/core/release/src/index.ts"
+      ],
+      "@platform/schema": [
+        "../../gutu-core/framework/core/schema/src/index.ts"
+      ],
+      "@platform/admin-builders": [
+        "../../libraries/gutu-lib-admin-builders/framework/libraries/admin-builders/src/index.ts"
+      ],
+      "@platform/admin-contracts": [
+        "../../libraries/gutu-lib-admin-contracts/framework/libraries/admin-contracts/src/index.ts"
+      ],
+      "@platform/admin-formview": [
+        "../../libraries/gutu-lib-admin-formview/framework/libraries/admin-formview/src/index.ts"
+      ],
+      "@platform/admin-listview": [
+        "../../libraries/gutu-lib-admin-listview/framework/libraries/admin-listview/src/index.ts"
+      ],
+      "@platform/admin-reporting": [
+        "../../libraries/gutu-lib-admin-reporting/framework/libraries/admin-reporting/src/index.ts"
+      ],
+      "@platform/admin-shell-workbench": [
+        "../../libraries/gutu-lib-admin-shell-workbench/framework/libraries/admin-shell-workbench/src/index.ts"
+      ],
+      "@platform/admin-widgets": [
+        "../../libraries/gutu-lib-admin-widgets/framework/libraries/admin-widgets/src/index.ts"
+      ],
+      "@platform/ai": [
+        "../../libraries/gutu-lib-ai/framework/libraries/ai/src/index.ts"
+      ],
+      "@platform/ai-evals": [
+        "../../libraries/gutu-lib-ai-evals/framework/libraries/ai-evals/src/index.ts"
+      ],
+      "@platform/ai-guardrails": [
+        "../../libraries/gutu-lib-ai-guardrails/framework/libraries/ai-guardrails/src/index.ts"
+      ],
+      "@platform/ai-mcp": [
+        "../../libraries/gutu-lib-ai-mcp/framework/libraries/ai-mcp/src/index.ts"
+      ],
+      "@platform/ai-memory": [
+        "../../libraries/gutu-lib-ai-memory/framework/libraries/ai-memory/src/index.ts"
+      ],
+      "@platform/ai-runtime": [
+        "../../libraries/gutu-lib-ai-runtime/framework/libraries/ai-runtime/src/index.ts"
+      ],
+      "@platform/analytics": [
+        "../../libraries/gutu-lib-analytics/framework/libraries/analytics/src/index.ts"
+      ],
+      "@platform/chart": [
+        "../../libraries/gutu-lib-chart/framework/libraries/chart/src/index.ts"
+      ],
+      "@platform/command-palette": [
+        "../../libraries/gutu-lib-command-palette/framework/libraries/command-palette/src/index.ts"
+      ],
+      "@platform/communication": [
+        "../../libraries/gutu-lib-communication/framework/libraries/communication/src/index.ts"
+      ],
+      "@platform/contracts": [
+        "../../libraries/gutu-lib-contracts/framework/libraries/contracts/src/index.ts"
+      ],
+      "@platform/data-table": [
+        "../../libraries/gutu-lib-data-table/framework/libraries/data-table/src/index.ts"
+      ],
+      "@platform/editor": [
+        "../../libraries/gutu-lib-editor/framework/libraries/editor/src/index.tsx"
+      ],
+      "@platform/email-templates": [
+        "../../libraries/gutu-lib-email-templates/framework/libraries/email-templates/src/index.ts"
+      ],
+      "@platform/form": [
+        "../../libraries/gutu-lib-form/framework/libraries/form/src/index.ts"
+      ],
+      "@platform/geo": [
+        "../../libraries/gutu-lib-geo/framework/libraries/geo/src/index.ts"
+      ],
+      "@platform/layout": [
+        "../../libraries/gutu-lib-layout/framework/libraries/layout/src/index.ts"
+      ],
+      "@platform/payments-core": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-core/src/index.ts"
+      ],
+      "@platform/payments-provider-2c2p": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-2c2p/src/index.ts"
+      ],
+      "@platform/payments-provider-adyen": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-adyen/src/index.ts"
+      ],
+      "@platform/payments-provider-airwallex": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-airwallex/src/index.ts"
+      ],
+      "@platform/payments-provider-alipay": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-alipay/src/index.ts"
+      ],
+      "@platform/payments-provider-amazon-pay": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-amazon-pay/src/index.ts"
+      ],
+      "@platform/payments-provider-amazon-payment-services": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-amazon-payment-services/src/index.ts"
+      ],
+      "@platform/payments-provider-asiapay-paydollar": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-asiapay-paydollar/src/index.ts"
+      ],
+      "@platform/payments-provider-authorize-net": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-authorize-net/src/index.ts"
+      ],
+      "@platform/payments-provider-billplz": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-billplz/src/index.ts"
+      ],
+      "@platform/payments-provider-bluesnap": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-bluesnap/src/index.ts"
+      ],
+      "@platform/payments-provider-braintree": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-braintree/src/index.ts"
+      ],
+      "@platform/payments-provider-buckaroo": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-buckaroo/src/index.ts"
+      ],
+      "@platform/payments-provider-cashfree-payments": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-cashfree-payments/src/index.ts"
+      ],
+      "@platform/payments-provider-ccavenue": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-ccavenue/src/index.ts"
+      ],
+      "@platform/payments-provider-checkout-com": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-checkout-com/src/index.ts"
+      ],
+      "@platform/payments-provider-cloudpayments": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-cloudpayments/src/index.ts"
+      ],
+      "@platform/payments-provider-conekta": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-conekta/src/index.ts"
+      ],
+      "@platform/payments-provider-cybersource": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-cybersource/src/index.ts"
+      ],
+      "@platform/payments-provider-dlocal": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-dlocal/src/index.ts"
+      ],
+      "@platform/payments-provider-doku": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-doku/src/index.ts"
+      ],
+      "@platform/payments-provider-dwolla": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-dwolla/src/index.ts"
+      ],
+      "@platform/payments-provider-easebuzz": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-easebuzz/src/index.ts"
+      ],
+      "@platform/payments-provider-ebanx": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-ebanx/src/index.ts"
+      ],
+      "@platform/payments-provider-ecommpay": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-ecommpay/src/index.ts"
+      ],
+      "@platform/payments-provider-eway": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-eway/src/index.ts"
+      ],
+      "@platform/payments-provider-eximbay": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-eximbay/src/index.ts"
+      ],
+      "@platform/payments-provider-fincode-bygmo": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-fincode-bygmo/src/index.ts"
+      ],
+      "@platform/payments-provider-fiserv": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-fiserv/src/index.ts"
+      ],
+      "@platform/payments-provider-fiuu": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-fiuu/src/index.ts"
+      ],
+      "@platform/payments-provider-flutterwave": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-flutterwave/src/index.ts"
+      ],
+      "@platform/payments-provider-fondy": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-fondy/src/index.ts"
+      ],
+      "@platform/payments-provider-forte": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-forte/src/index.ts"
+      ],
+      "@platform/payments-provider-global-payments": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-global-payments/src/index.ts"
+      ],
+      "@platform/payments-provider-helcim": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-helcim/src/index.ts"
+      ],
+      "@platform/payments-provider-hitpay": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-hitpay/src/index.ts"
+      ],
+      "@platform/payments-provider-hyperpay": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-hyperpay/src/index.ts"
+      ],
+      "@platform/payments-provider-instamojo": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-instamojo/src/index.ts"
+      ],
+      "@platform/payments-provider-intasend": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-intasend/src/index.ts"
+      ],
+      "@platform/payments-provider-ipay88": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-ipay88/src/index.ts"
+      ],
+      "@platform/payments-provider-iyzico": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-iyzico/src/index.ts"
+      ],
+      "@platform/payments-provider-klarna": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-klarna/src/index.ts"
+      ],
+      "@platform/payments-provider-komoju": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-komoju/src/index.ts"
+      ],
+      "@platform/payments-provider-kushki": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-kushki/src/index.ts"
+      ],
+      "@platform/payments-provider-liqpay": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-liqpay/src/index.ts"
+      ],
+      "@platform/payments-provider-m-pesa-daraja": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-m-pesa-daraja/src/index.ts"
+      ],
+      "@platform/payments-provider-mercado-pago": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-mercado-pago/src/index.ts"
+      ],
+      "@platform/payments-provider-midtrans": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-midtrans/src/index.ts"
+      ],
+      "@platform/payments-provider-mollie": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-mollie/src/index.ts"
+      ],
+      "@platform/payments-provider-monei": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-monei/src/index.ts"
+      ],
+      "@platform/payments-provider-moneris": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-moneris/src/index.ts"
+      ],
+      "@platform/payments-provider-mtn-momo": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-mtn-momo/src/index.ts"
+      ],
+      "@platform/payments-provider-multisafepay": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-multisafepay/src/index.ts"
+      ],
+      "@platform/payments-provider-myfatoorah": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-myfatoorah/src/index.ts"
+      ],
+      "@platform/payments-provider-nexi-checkout-nets": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-nexi-checkout-nets/src/index.ts"
+      ],
+      "@platform/payments-provider-nmi": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-nmi/src/index.ts"
+      ],
+      "@platform/payments-provider-nuvei": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-nuvei/src/index.ts"
+      ],
+      "@platform/payments-provider-openpay": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-openpay/src/index.ts"
+      ],
+      "@platform/payments-provider-opn-payments-omise": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-opn-payments-omise/src/index.ts"
+      ],
+      "@platform/payments-provider-ozow": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-ozow/src/index.ts"
+      ],
+      "@platform/payments-provider-pagar-me": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-pagar-me/src/index.ts"
+      ],
+      "@platform/payments-provider-pagbank-pagseguro": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-pagbank-pagseguro/src/index.ts"
+      ],
+      "@platform/payments-provider-pay-jp": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-pay-jp/src/index.ts"
+      ],
+      "@platform/payments-provider-payfast": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-payfast/src/index.ts"
+      ],
+      "@platform/payments-provider-payjunction": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-payjunction/src/index.ts"
+      ],
+      "@platform/payments-provider-paymob": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-paymob/src/index.ts"
+      ],
+      "@platform/payments-provider-paymongo": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-paymongo/src/index.ts"
+      ],
+      "@platform/payments-provider-paypal-checkout": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-paypal-checkout/src/index.ts"
+      ],
+      "@platform/payments-provider-payrexx": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-payrexx/src/index.ts"
+      ],
+      "@platform/payments-provider-paysafe": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-paysafe/src/index.ts"
+      ],
+      "@platform/payments-provider-paysera": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-paysera/src/index.ts"
+      ],
+      "@platform/payments-provider-paystack": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-paystack/src/index.ts"
+      ],
+      "@platform/payments-provider-paytabs": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-paytabs/src/index.ts"
+      ],
+      "@platform/payments-provider-paytm-payment-gateway": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-paytm-payment-gateway/src/index.ts"
+      ],
+      "@platform/payments-provider-paytrail": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-paytrail/src/index.ts"
+      ],
+      "@platform/payments-provider-payu-india": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-payu-india/src/index.ts"
+      ],
+      "@platform/payments-provider-peach-payments": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-peach-payments/src/index.ts"
+      ],
+      "@platform/payments-provider-pesapal": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-pesapal/src/index.ts"
+      ],
+      "@platform/payments-provider-phonepe-payment-gateway": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-phonepe-payment-gateway/src/index.ts"
+      ],
+      "@platform/payments-provider-placetopay": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-placetopay/src/index.ts"
+      ],
+      "@platform/payments-provider-przelewy24": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-przelewy24/src/index.ts"
+      ],
+      "@platform/payments-provider-rapyd": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-rapyd/src/index.ts"
+      ],
+      "@platform/payments-provider-razorpay": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-razorpay/src/index.ts"
+      ],
+      "@platform/payments-provider-redsys": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-redsys/src/index.ts"
+      ],
+      "@platform/payments-provider-senangpay": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-senangpay/src/index.ts"
+      ],
+      "@platform/payments-provider-shift4": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-shift4/src/index.ts"
+      ],
+      "@platform/payments-provider-square": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-square/src/index.ts"
+      ],
+      "@platform/payments-provider-stripe": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-stripe/src/index.ts"
+      ],
+      "@platform/payments-provider-tap-payments": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-tap-payments/src/index.ts"
+      ],
+      "@platform/payments-provider-toss-payments": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-toss-payments/src/index.ts"
+      ],
+      "@platform/payments-provider-toyyibpay": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-toyyibpay/src/index.ts"
+      ],
+      "@platform/payments-provider-tpay": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-tpay/src/index.ts"
+      ],
+      "@platform/payments-provider-transbank": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-transbank/src/index.ts"
+      ],
+      "@platform/payments-provider-vipps-mobilepay": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-vipps-mobilepay/src/index.ts"
+      ],
+      "@platform/payments-provider-viva-com": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-viva-com/src/index.ts"
+      ],
+      "@platform/payments-provider-wechat-pay": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-wechat-pay/src/index.ts"
+      ],
+      "@platform/payments-provider-wompi": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-wompi/src/index.ts"
+      ],
+      "@platform/payments-provider-worldline": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-worldline/src/index.ts"
+      ],
+      "@platform/payments-provider-worldpay": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-worldpay/src/index.ts"
+      ],
+      "@platform/payments-provider-xendit": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-xendit/src/index.ts"
+      ],
+      "@platform/payments-provider-yookassa": [
+        "../../libraries/gutu-lib-payments/framework/libraries/payments-provider-yookassa/src/index.ts"
+      ],
+      "@platform/query": [
+        "../../libraries/gutu-lib-query/framework/libraries/query/src/index.ts"
+      ],
+      "@platform/router": [
+        "../../libraries/gutu-lib-router/framework/libraries/router/src/index.ts"
+      ],
+      "@platform/search": [
+        "../../libraries/gutu-lib-search/framework/libraries/search/src/index.ts"
+      ],
+      "@platform/telemetry-ui": [
+        "../../libraries/gutu-lib-telemetry-ui/framework/libraries/telemetry-ui/src/index.ts"
+      ],
+      "@platform/ui": [
+        "../../libraries/gutu-lib-ui/framework/libraries/ui/src/index.ts"
+      ],
+      "@platform/ui-editor": [
+        "../../libraries/gutu-lib-ui-editor/framework/libraries/ui-editor/src/index.ts"
+      ],
+      "@platform/ui-form": [
+        "../../libraries/gutu-lib-ui-form/framework/libraries/ui-form/src/index.ts"
+      ],
+      "@platform/ui-kit": [
+        "../../libraries/gutu-lib-ui-kit/framework/libraries/ui-kit/src/index.ts"
+      ],
+      "@platform/ui-query": [
+        "../../libraries/gutu-lib-ui-query/framework/libraries/ui-query/src/index.ts"
+      ],
+      "@platform/ui-router": [
+        "../../libraries/gutu-lib-ui-router/framework/libraries/ui-router/src/index.ts"
+      ],
+      "@platform/ui-shell": [
+        "../../libraries/gutu-lib-ui-shell/framework/libraries/ui-shell/src/index.ts"
+      ],
+      "@platform/ui-table": [
+        "../../libraries/gutu-lib-ui-table/framework/libraries/ui-table/src/index.ts"
+      ],
+      "@platform/ui-zone-next": [
+        "../../libraries/gutu-lib-ui-zone-next/framework/libraries/ui-zone-next/src/index.ts"
+      ],
+      "@platform/ui-zone-static": [
+        "../../libraries/gutu-lib-ui-zone-static/framework/libraries/ui-zone-static/src/index.ts"
+      ],
+      "@plugins/admin-shell-workbench": [
+        "../gutu-plugin-admin-shell-workbench/framework/builtin-plugins/admin-shell-workbench/src/index.ts"
+      ],
+      "@plugins/ai-core": [
+        "../gutu-plugin-ai-core/framework/builtin-plugins/ai-core/src/index.ts"
+      ],
+      "@plugins/ai-evals": [
+        "../gutu-plugin-ai-evals/framework/builtin-plugins/ai-evals/src/index.ts"
+      ],
+      "@plugins/ai-rag": [
+        "../gutu-plugin-ai-rag/framework/builtin-plugins/ai-rag/src/index.ts"
+      ],
+      "@plugins/ai-skills-core": [
+        "../gutu-plugin-ai-skills-core/framework/builtin-plugins/ai-skills-core/src/index.ts"
+      ],
+      "@plugins/audit-core": [
+        "../gutu-plugin-audit-core/framework/builtin-plugins/audit-core/src/index.ts"
+      ],
+      "@plugins/auth-core": [
+        "../gutu-plugin-auth-core/framework/builtin-plugins/auth-core/src/index.ts"
+      ],
+      "@plugins/automation-core": [
+        "../gutu-plugin-automation-core/framework/builtin-plugins/automation-core/src/index.ts"
+      ],
+      "@plugins/booking-core": [
+        "../gutu-plugin-booking-core/framework/builtin-plugins/booking-core/src/index.ts"
+      ],
+      "@plugins/community-core": [
+        "../gutu-plugin-community-core/framework/builtin-plugins/community-core/src/index.ts"
+      ],
+      "@plugins/company-builder-core": [
+        "../gutu-plugin-company-builder-core/framework/builtin-plugins/company-builder-core/src/index.ts"
+      ],
+      "@plugins/content-core": [
+        "../gutu-plugin-content-core/framework/builtin-plugins/content-core/src/index.ts"
+      ],
+      "@plugins/dashboard-core": [
+        "../gutu-plugin-dashboard-core/framework/builtin-plugins/dashboard-core/src/index.ts"
+      ],
+      "@plugins/document-core": [
+        "../gutu-plugin-document-core/framework/builtin-plugins/document-core/src/index.ts"
+      ],
+      "@plugins/execution-workspaces-core": [
+        "../gutu-plugin-execution-workspaces-core/framework/builtin-plugins/execution-workspaces-core/src/index.ts"
+      ],
+      "@plugins/files-core": [
+        "../gutu-plugin-files-core/framework/builtin-plugins/files-core/src/index.ts"
+      ],
+      "@plugins/forms-core": [
+        "framework/builtin-plugins/forms-core/src/index.ts"
+      ],
+      "@plugins/integration-core": [
+        "../gutu-plugin-integration-core/framework/builtin-plugins/integration-core/src/index.ts"
+      ],
+      "@plugins/issues-core": [
+        "../gutu-plugin-issues-core/framework/builtin-plugins/issues-core/src/index.ts"
+      ],
+      "@plugins/jobs-core": [
+        "../gutu-plugin-jobs-core/framework/builtin-plugins/jobs-core/src/index.ts"
+      ],
+      "@plugins/knowledge-core": [
+        "../gutu-plugin-knowledge-core/framework/builtin-plugins/knowledge-core/src/index.ts"
+      ],
+      "@plugins/notifications-core": [
+        "../gutu-plugin-notifications-core/framework/builtin-plugins/notifications-core/src/index.ts"
+      ],
+      "@plugins/org-tenant-core": [
+        "../gutu-plugin-org-tenant-core/framework/builtin-plugins/org-tenant-core/src/index.ts"
+      ],
+      "@plugins/page-builder-core": [
+        "../gutu-plugin-page-builder-core/framework/builtin-plugins/page-builder-core/src/index.ts"
+      ],
+      "@plugins/payments-core": [
+        "../gutu-plugin-payments-core/framework/builtin-plugins/payments-core/src/index.ts"
+      ],
+      "@plugins/portal-core": [
+        "../gutu-plugin-portal-core/framework/builtin-plugins/portal-core/src/index.ts"
+      ],
+      "@plugins/role-policy-core": [
+        "../gutu-plugin-role-policy-core/framework/builtin-plugins/role-policy-core/src/index.ts"
+      ],
+      "@plugins/runtime-bridge-core": [
+        "../gutu-plugin-runtime-bridge-core/framework/builtin-plugins/runtime-bridge-core/src/index.ts"
+      ],
+      "@plugins/search-core": [
+        "../gutu-plugin-search-core/framework/builtin-plugins/search-core/src/index.ts"
+      ],
+      "@plugins/template-core": [
+        "../gutu-plugin-template-core/framework/builtin-plugins/template-core/src/index.ts"
+      ],
+      "@plugins/user-directory": [
+        "../gutu-plugin-user-directory/framework/builtin-plugins/user-directory/src/index.ts"
+      ],
+      "@plugins/workflow-core": [
+        "../gutu-plugin-workflow-core/framework/builtin-plugins/workflow-core/src/index.ts"
+      ],
+      "@apps/docs": [
+        "../../apps/gutu-app-docs/apps/docs/src/index.ts"
+      ],
+      "@apps/examples": [
+        "../../apps/gutu-app-examples/apps/examples/src/index.ts"
+      ],
+      "@apps/platform-dev-console": [
+        "../../apps/gutu-app-platform-dev-console/apps/platform-dev-console/src/index.ts"
+      ],
+      "@apps/playground": [
+        "../../apps/gutu-app-playground/apps/playground/src/index.ts"
+      ],
+      "@gutu-host": [
+        "../../admin-panel/backend/src/host/index.ts"
+      ],
+      "@gutu-host/*": [
+        "../../admin-panel/backend/src/host/*"
+      ],
+      "@gutu-plugin/accounting-core": [
+        "../../plugins/gutu-plugin-accounting-core/framework/builtin-plugins/accounting-core/src/host-plugin/index.ts"
+      ],
+      "@gutu-plugin/sales-core": [
+        "../../plugins/gutu-plugin-sales-core/framework/builtin-plugins/sales-core/src/host-plugin/index.ts"
+      ],
+      "@gutu-plugin/inventory-core": [
+        "../../plugins/gutu-plugin-inventory-core/framework/builtin-plugins/inventory-core/src/host-plugin/index.ts"
+      ],
+      "@gutu-plugin/manufacturing-core": [
+        "../../plugins/gutu-plugin-manufacturing-core/framework/builtin-plugins/manufacturing-core/src/host-plugin/index.ts"
+      ],
+      "@gutu-plugin/pricing-tax-core": [
+        "../../plugins/gutu-plugin-pricing-tax-core/framework/builtin-plugins/pricing-tax-core/src/host-plugin/index.ts"
+      ],
+      "@gutu-plugin/treasury-core": [
+        "../../plugins/gutu-plugin-treasury-core/framework/builtin-plugins/treasury-core/src/host-plugin/index.ts"
+      ],
+      "@gutu-plugin/e-invoicing-core": [
+        "../../plugins/gutu-plugin-e-invoicing-core/framework/builtin-plugins/e-invoicing-core/src/host-plugin/index.ts"
+      ],
+      "@gutu-plugin/hr-payroll-core": [
+        "../../plugins/gutu-plugin-hr-payroll-core/framework/builtin-plugins/hr-payroll-core/src/host-plugin/index.ts"
+      ],
+      "@gutu-plugin/notifications-core": [
+        "../../plugins/gutu-plugin-notifications-core/framework/builtin-plugins/notifications-core/src/host-plugin/index.ts"
+      ],
+      "@gutu-plugin/template-core": [
+        "../../plugins/gutu-plugin-template-core/framework/builtin-plugins/template-core/src/host-plugin/index.ts"
+      ],
+      "@gutu-plugin/forms-core": [
+        "../../plugins/gutu-plugin-forms-core/framework/builtin-plugins/forms-core/src/host-plugin/index.ts"
+      ],
+      "@gutu-plugin/integration-core": [
+        "../../plugins/gutu-plugin-integration-core/framework/builtin-plugins/integration-core/src/host-plugin/index.ts"
+      ],
+      "@gutu-plugin/analytics-bi-core": [
+        "../../plugins/gutu-plugin-analytics-bi-core/framework/builtin-plugins/analytics-bi-core/src/host-plugin/index.ts"
+      ]
+    },
+    "jsx": "react-jsx",
+    "lib": [
+      "ES2022",
+      "DOM",
+      "DOM.Iterable"
+    ],
+    "typeRoots": [
+      "../../node_modules",
+      "../../node_modules/@types"
+    ]
+  }
+}

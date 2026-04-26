@@ -1,0 +1,11 @@
+node_modules/
+.bun/
+.cache/
+dist/
+build/
+*.log
+.DS_Store
+.vscode/
+.idea/
+.env
+.env.local
